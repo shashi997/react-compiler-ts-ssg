@@ -1,6 +1,13 @@
 # React 19: Compiler + Hybrid SSG/CSR Demo
 
+[![Lighthouse Score](https://img.shields.io/badge/Lighthouse-100%2F100-brightgreen)](https://github.com/shashi997/react-compiler-ts-ssg)
+> **Performance: 100** | **SEO: 100**
+
 This repository is an reference for building modern React applications using the **React 19 Compiler** and **React Router 7 Framework Mode**. It demonstrates a hybrid rendering strategy: **SSG** (Static Site Generation) for marketing pages and **CSR** (Client-Side Rendering) for interactive dashboards.
+
+## 📊 Performance Benchmark
+![Lighthouse Score Screenshot](./public/screenshot.png)
+
 
 ## ✨ Key Features
 
